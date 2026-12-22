@@ -1,3 +1,5 @@
 ---
 exclude_paths:
   - "IgnoreThisFile.md"
+include_paths:
+  - "organization-rules/kept-by-include-paths.md"
